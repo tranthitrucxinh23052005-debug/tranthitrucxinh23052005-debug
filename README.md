@@ -1,64 +1,63 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/tranthitrucxinh23052005-debug/tranthitrucxinh23052005-debug/main/header.gif" alt="TX's Data Science Header" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=250&section=header&text=Welcome%20to%20TX's%20Space!&fontSize=50&animation=fadeIn&fontAlignY=38&desc=Data%20Science%20%7C%20Econometrics%20%7C%20Full-stack%20Integration&descAlignY=51&descAlign=62" width="100%"/>
 </div>
 
-# <img src="https://raw.githubusercontent.com/tranthitrucxinh23052005-debug/tranthitrucxinh23052005-debug/main/wave.gif" width="30"/> Konichiwa! 👋
+# <img src="https://media.giphy.com/media/hvRJCLFzcasr14yMyj/giphy.gif" width="30"/> Konichiwa!
 
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?lines=Data%20Science%20in%20Business%20Major;AU-AVAGO%20Data%20Intern;Python%2C%20Java%2C%20SQL%2C%20React;Macroeconometrics%2C%20Risk%20Modeling&font=Fira%20Code&center=true&width=500&height=40&color=f75c7e&vCenter=true&pause=1000&size=20" alt="TX's Skills Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com/?lines=Data%20Science%20in%20Business%20Major;AU-AVAGO%20Data%20Intern;Python%2C%20Java%2C%20SQL%2C%20React;Macroeconometrics%20%26%20Risk%20Modeling&font=Fira%20Code&center=true&width=550&height=40&color=f75c7e&vCenter=true&pause=1000&size=20" alt="TX's Skills Typing SVG" />
 </div>
 
 <div align="right">
-  <img src="https://raw.githubusercontent.com/tranthitrucxinh23052005-debug/tranthitrucxinh23052005-debug/main/data_anim.gif" alt="Data Science Animation" width="150" />
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Bar%20Chart.png" alt="Data Science Animation" width="120" />
 </div>
 
 ## 🧐 About Me
 
 <p>
-  I'm Truc Xinh <img src="https://raw.githubusercontent.com/tranthitrucxinh23052005-debug/tranthitrucxinh23052005-debug/main/hacker.gif" width="20"/>, a Data Science in Business student at the Banking University of Ho Chi Minh City (HUB). My academic journey bridges the gap between advanced econometric forecasting and scalable software engineering.
+  I'm TX, a Data Science in Business student at the Banking University of Ho Chi Minh City (HUB). My academic and professional focus bridges advanced econometric forecasting with scalable software engineering.
 </p>
 
 - 🎓 &nbsp; **University:** Banking University of Ho Chi Minh City (HUB)
 - 📊 &nbsp; **Major:** Data Science in Business
 - 🔭 &nbsp; **Goal:** Mastering applied econometrics, risk modeling, and full-stack integration for impactful business solutions.
-- ⚡ &nbsp; **Hobbies:** Exploring data visualization, experimenting with new tech stacks, and watching anime.
-- 💬 &nbsp; **Ping Me:** About #data, #econometrics, #softwaredev, #communityops, or any collaborative opportunities!
-- ⚡ &nbsp; **Fun Fact:** I love meeting new people and discovering food spots!
+- ⚡ &nbsp; **Languages:** Vietnamese (Native), English (TOEIC), Chinese (HSK 2).
 
 ---
 
 ## 🛠️ Languages and Tools
 
-### <img src="https://raw.githubusercontent.com/tranthitrucxinh23052005-debug/tranthitrucxinh23052005-debug/main/ai.gif" width="30"/> Programming & Core
+### Programming & Core
 
 <p align="left">
-  <a href="https://www.python.org" target="_blank"> <img align="left" alt="Python" height="42px" src="https://raw.githubusercontent.com/tranthitrucxinh23052005-debug/github_readme_icons/main/language_and_tools/square/python/python.svg"></a>
-  <a href="https://www.java.com" target="_blank"><img align="left" alt="Java" height="42px" src="https://raw.githubusercontent.com/tranthitrucxinh23052005-debug/github_readme_icons/main/language_and_tools/square/java/java.svg"></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"> <img align="left" alt="JavaScript" height="42px" src="https://raw.githubusercontent.com/tranthitrucxinh23052005-debug/github_readme_icons/main/language_and_tools/square/javascript/javascript.svg"> </a>
+  <img src="https://img.shields.io/badge/Python-14354C?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/SQL-025E8C?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQL" />
 </p>
-<br>
 
-### 🧰 Tools & Platforms
+### Tools & Platforms
 
 <p align="left">
-  <a href="https://git-scm.com/" target="_blank"> <img src="https://raw.githubusercontent.com/tranthitrucxinh23052005-debug/github_readme_icons/main/language_and_tools/square/git-scm/git-scm.svg" align="left" alt="git" height='42px'/> </a>
-  <a href="https://reactjs.org/" target="_blank"> <img align="left" alt="React" height="42px" src="https://raw.githubusercontent.com/tranthitrucxinh23052005-debug/github_readme_icons/main/language_and_tools/square/react/react.svg"></a>
+  <img src="https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
 </p>
-<br>
 
 ---
 
 ## 🚀 Current Focus & Projects
 
 <p>
-  Currently channeling my academic knowledge into real-world business analytics at AU-AVAGO Company Limited and developing a robust open-source data hub for students.
+  Applying data-driven methodologies to support business intelligence and developing educational platforms.
 </p>
 
-- 💼 &nbsp; **Data Analytics Intern @ AU-AVAGO:** Driving data-informed decision-making for business intelligence operations.
-- 📊 &nbsp; **VNCB Legal Case Analysis:** Interactive data science exploration of Pham Cong Danh legal case, focusing on risk modeling and economic impact.
-- 🌐 &nbsp; **DS OPEN HUB:** Establishing a digital data bank and collaborative GitHub resource platform for students.
-- 🚀 &nbsp; **CLICK! Bứt phá khởi nghiệp 2026:** Leading a startup project on scalable data analysis solutions.
-- 🌐 &nbsp; **Sunniewithlove:** Building an educational web app for early childhood development.
+- 💼 &nbsp; **Data Analytics Intern @ AU-AVAGO:** Driving data-informed decision-making for business operations.
+- 📊 &nbsp; **VNCB Legal Case Analysis:** Interactive data science exploration of the Pham Cong Danh case, focusing on risk modeling.
+- 🌐 &nbsp; **DS OPEN HUB:** Architecting a digital data bank and collaborative GitHub resource platform for students.
+- 🚀 &nbsp; **CLICK! Bứt phá khởi nghiệp 2026:** Developing a specialized startup project focused on scalable data analysis solutions.
+- 🌐 &nbsp; **Sunniewithlove:** Building an educational web application tailored for early childhood development.
 
 ---
 
@@ -84,7 +83,7 @@
 
 ## 💡 Academic Highlights
 
-- 🌟 &nbsp; consistent recipient of Academic Scholarships (2023-2024, 2024-2025).
+- 🌟 &nbsp; Consistent recipient of Academic Scholarships (2023-2024, 2024-2025).
 - 🏆 &nbsp; Awarded "Excellent Student" Certificate by HUB Rector.
 - 🤝 &nbsp; Executive Board Member (Class & Student Branch DH39KH01).
 
@@ -97,7 +96,7 @@
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://linkedin.com/in/tranthitrucxinh/">
+  <a href="https://www.linkedin.com/in/tranthitrucxinh/">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
 </div>
@@ -105,5 +104,5 @@
 <br/>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/tranthitrucxinh23052005-debug/tranthitrucxinh23052005-debug/main/hacker.gif" alt="Hacker Cat Animation" width="100" />
+  <img src="https://media.giphy.com/media/qgQUggCGvnPj83ubVX/giphy.gif" alt="Coding Animation" width="200" />
 </div>
