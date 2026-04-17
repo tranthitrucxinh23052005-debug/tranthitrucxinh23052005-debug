@@ -5,7 +5,7 @@
 # <img src="https://media.giphy.com/media/hvRJCLFzcasr14yMyj/giphy.gif" width="30"/> Konichiwa!
 
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?lines=Data%20Science%20in%20Business%20Major;AU-AVAGO%20Data%20Intern;Python%2C%20Java%2C%20SQL%2C%20React;Macroeconometrics%20%26%20Risk%20Modeling&font=Fira%20Code&center=true&width=550&height=40&color=f75c7e&vCenter=true&pause=1000&size=20" alt="TX's Skills Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com/?lines=Data%20Science%20in%20Business%20Major;Python%2C%20Java%2C%20SQL%2C%20React;Macroeconometrics%20%26%20Risk%20Modeling&font=Fira%20Code&center=true&width=550&height=40&color=f75c7e&vCenter=true&pause=1000&size=20" alt="TX's Skills Typing SVG" />
 </div>
 
 <div align="right">
