@@ -53,11 +53,9 @@
   Applying data-driven methodologies to support business intelligence and developing educational platforms.
 </p>
 
-- 💼 &nbsp; **Data Analytics Intern @ AU-AVAGO:** Driving data-informed decision-making for business operations.
 - 📊 &nbsp; **VNCB Legal Case Analysis:** Interactive data science exploration of the Pham Cong Danh case, focusing on risk modeling.
 - 🌐 &nbsp; **DS OPEN HUB:** Architecting a digital data bank and collaborative GitHub resource platform for students.
 - 🚀 &nbsp; **CLICK! Bứt phá khởi nghiệp 2026:** Developing a specialized startup project focused on scalable data analysis solutions.
-- 🌐 &nbsp; **Sunniewithlove:** Building an educational web application tailored for early childhood development.
 
 ---
 
